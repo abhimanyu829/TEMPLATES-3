@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime.CsN_8e7u.mjs";function t(e,t){return{description:`Wood-fired Mediterranean dining, natural cellar wines, and limestone architecture. An editorial restaurant experience.`,robots:`max-image-preview:large`,title:`Brasca — Contemporary Mediterranean Hearth`}}function n(){return(n=e((()=>{})))()}export{t as n,n as t};
