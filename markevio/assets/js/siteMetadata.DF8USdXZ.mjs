@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime.Bi-D_2cA.mjs";function t(e,t){return{description:`Markevio is a social-first growth agency that plans, shoots, posts and boosts content that turns scrollers into loyal customers.`,robots:`max-image-preview:large`,title:`Markevio — Social Media Growth Agency`}}function n(){return(n=e((()=>{})))()}export{t as n,n as t};
